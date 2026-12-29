@@ -8,6 +8,14 @@ local y opera el día a día de mi negocio — pero **nunca ejecuta nada sensibl
 aprobación**.
 
 No es un demo ni un chatbot: lleva semanas trabajando conmigo todos los días.
+Y es desarrollo propio de punta a punta — soy desarrollador de software full-stack,
+y aquí está todo el espectro: desde el shader WebGL que dibuja el núcleo hasta el
+backend en Rust, pasando por los servidores de herramientas y la infraestructura.
+
+![El HUD de LEO: el núcleo «León» — el emblema de JogTech como nube de ~10 000 partículas WebGL que reacciona a la voz](docs/hud.png)
+
+*El centro de mando: núcleo «León» en partículas 3D (reacciona a la voz), telemetría del
+sistema y del negocio en vivo, y la conversación por voz como subtítulos.*
 
 ---
 
@@ -38,6 +46,9 @@ No es un demo ni un chatbot: lleva semanas trabajando conmigo todos los días.
   punta a punta — cada paso sensible pasa por una **cola de aprobación humana**.
 - 🛡 **Gobernado.** LEO propone, yo decido. Las acciones irreversibles exigen orden
   directa y explícita, confirmación en voz alta y quedan auditadas.
+- 🔐 **Solo obedece a su dueño.** Verificación local de hablante (x-vectors + distancia
+  coseno, umbral autocalibrado al enrolar): una voz que no es la mía no lo despierta
+  ni puede darle órdenes, ni siquiera en mitad de una conversación.
 
 ---
 
@@ -81,6 +92,10 @@ herramienta declarada, con su contrato y sus límites, no un script suelto.
 | HUD | Panel web propio (canvas, partículas 3D, telemetría en vivo) |
 | Negocio | CRM propio en Rust (Axum) + PostgreSQL · n8n para workflows |
 | Infra | 100 % self-hosted en GNU/Linux · Docker Compose · systemd |
+
+Todo el stack es desarrollo propio: el shader de partículas del núcleo, el servidor del
+panel en Node, los servidores MCP, el pipeline de voz en Python, el CRM en Rust y la
+orquestación de la infraestructura.
 
 ---
 
